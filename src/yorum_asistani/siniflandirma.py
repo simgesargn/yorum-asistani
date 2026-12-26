@@ -50,10 +50,13 @@ def oy_bul(metin: str, secenekler: tuple[str, ...] = ("A", "B", "C")) -> str | N
             rf"{yalniz}\s+{_OY_SOZU}",  # B olsun
             rf"\b{_ON_SOZ}\W+{yalniz}(?=\W*$|\s*[.,!\n]|\s+{_OY_SOZU})",  # bence C
         )
-        if any(re.search(k, sade) for k in kaliplar):
-            bulunan.add(secenek)
-        elif re.search(rf"^\W*{secenek}{_EK}\s*[.,!:)\-\n]", metin) or re.search(
-            rf"(?<!\w){secenek}\W*$", metin
+        # büyük harfle yazılmış oy, cümlenin başında ya da sonunda
+        buyuk_harf = (
+            rf"^\W*{secenek}{_EK}\s*[.,!:)\-\n]",
+            rf"(?<!\w){secenek}\W*$",
+        )
+        if any(re.search(k, sade) for k in kaliplar) or any(
+            re.search(k, metin) for k in buyuk_harf
         ):
             bulunan.add(secenek)
 

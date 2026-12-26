@@ -110,8 +110,10 @@ def rapor_yaz(db: sqlite3.Connection, klasor: str | Path) -> Path:
             "",
             f"**{kazanan_metni(oylar)}**",
             "",
-            f"{v.yorum_sayisi} yorum, {v.tekil_izleyici} farklı izleyici, "
-            f"{v.oy_veren} kişi oy verdi, {v.cevapsiz_soru} soru cevap bekliyor.",
+            (
+                f"{v.yorum_sayisi} yorum, {v.tekil_izleyici} farklı izleyici, "
+                f"{v.oy_veren} kişi oy verdi, {v.cevapsiz_soru} soru cevap bekliyor."
+            ),
             "",
             f"![Oylar ve yorum türleri]({resim})",
             "",
