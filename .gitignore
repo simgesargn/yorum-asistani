@@ -1,0 +1,27 @@
+# Gizli bilgiler
+.env
+client_secret*.json
+token*.json
+
+# Gerçek izleyici verisi ve üretilen çıktılar
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+raporlar/
+demo-cikti/
+DURUM.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Sistem
+.DS_Store
