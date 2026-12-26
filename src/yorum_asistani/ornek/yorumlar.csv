@@ -1,0 +1,57 @@
+yorum_id,video_id,ust_yorum_id,yazar,metin,begeni,tarih,etiket,oy
+y001,ornek-1,,kanal_sahibi,Sıradaki bölümde ne olsun? A: Anahtarı saklasın B: Polise versin C: Kapıyı açsın,3,2026-01-05T17:17:00Z,soru,
+y002,ornek-1,,izleyici_01,A,4,2026-01-05T17:34:00Z,oy,A
+y003,ornek-1,,izleyici_02,B olsun lütfen,2,2026-01-05T17:51:00Z,oy,B
+y004,ornek-1,,izleyici_03,bence C,1,2026-01-05T18:08:00Z,oy,C
+y005,ornek-1,,izleyici_04,C!!!,0,2026-01-05T18:25:00Z,oy,C
+y006,ornek-1,,izleyici_05,C şıkkı çok daha heyecanlı olur,6,2026-01-05T18:42:00Z,oy,C
+y007,ornek-1,,izleyici_06,A değil C,1,2026-01-05T18:59:00Z,oy,C
+y008,ornek-1,,izleyici_07,Yeni bölüm ne zaman gelecek?,12,2026-01-05T19:16:00Z,soru,
+y009,ornek-1,,izleyici_08,"Çizimler çok güzel olmuş, eline sağlık",15,2026-01-05T19:33:00Z,ovgu,
+y010,ornek-1,,izleyici_09,"ses çok kısık, zor duydum",7,2026-01-05T19:50:00Z,elestiri,
+y011,ornek-1,,izleyici_10,Kanalıma da abone olun karşılıklı takip,0,2026-01-05T20:07:00Z,spam,
+y012,ornek-1,,izleyici_11,"B, çünkü en mantıklısı o",3,2026-01-05T20:24:00Z,oy,B
+y013,ornek-1,,izleyici_12,A mı olacak yoksa B mi?,2,2026-01-05T20:41:00Z,soru,
+y014,ornek-1,,izleyici_13,a ne tatlı bir kız bu,1,2026-01-05T20:58:00Z,ovgu,
+y015,ornek-1,,izleyici_02,fikrimi değiştirdim C olsun,1,2026-01-05T21:15:00Z,oy,C
+y016,ornek-1,,izleyici_14,İlk bölümden bağımlısı oldum,9,2026-01-05T21:32:00Z,ovgu,
+y017,ornek-1,,izleyici_15,Anahtar kimin acaba,5,2026-01-05T21:49:00Z,soru,
+y018,ornek-1,y017,kanal_sahibi,Yakında öğreneceğiz,4,2026-01-05T22:06:00Z,diger,
+y019,ornek-1,,izleyici_16,C olmasın lütfen,0,2026-01-05T22:23:00Z,diger,
+y020,ornek-1,,izleyici_17,ben buradayım,0,2026-01-05T22:40:00Z,diger,
+y021,ornek-2,,izleyici_01,A A A,2,2026-01-12T17:17:00Z,oy,A
+y022,ornek-2,,izleyici_03,oyum A,1,2026-01-12T17:34:00Z,oy,A
+y023,ornek-2,,izleyici_05,B'yi seçiyorum,3,2026-01-12T17:51:00Z,oy,B
+y024,ornek-2,,izleyici_18,🅱️,1,2026-01-12T18:08:00Z,oy,B
+y025,ornek-2,,izleyici_19,Bu sefer kesinlikle B,2,2026-01-12T18:25:00Z,oy,B
+y026,ornek-2,,izleyici_20,"A olsun, bu arada yeni bölüm ne zaman?",8,2026-01-12T18:42:00Z,soru,A
+y027,ornek-2,,izleyici_21,çok kısa olmuş ya,11,2026-01-12T18:59:00Z,elestiri,
+y028,ornek-2,,izleyici_22,hiç güzel değil bu bölüm,1,2026-01-12T19:16:00Z,elestiri,
+y029,ornek-2,,izleyici_23,"Kötü değil, devam",2,2026-01-12T19:33:00Z,ovgu,
+y030,ornek-2,,izleyici_24,Hangi programla çiziyorsun?,10,2026-01-12T19:50:00Z,soru,
+y031,ornek-2,,izleyici_25,Evden kolay para kazanmak için profilime bak,0,2026-01-12T20:07:00Z,spam,
+y032,ornek-2,,izleyici_08,HARİKA BİR BÖLÜM,14,2026-01-12T20:24:00Z,ovgu,
+y033,ornek-2,,izleyici_26,❤️❤️❤️,5,2026-01-12T20:41:00Z,ovgu,
+y034,ornek-2,,izleyici_27,A ya da B fark etmez,0,2026-01-12T20:58:00Z,diger,
+y035,ornek-2,,izleyici_28,Trendeki adam babası çıkacak kesin,13,2026-01-12T21:15:00Z,diger,
+y036,ornek-2,,izleyici_29,ay çok komikti yaa,6,2026-01-12T21:32:00Z,ovgu,
+y037,ornek-2,,izleyici_30,Müzik sesi konuşmayı bastırıyor,9,2026-01-12T21:49:00Z,elestiri,
+y038,ornek-2,,izleyici_04,C,0,2026-01-12T22:06:00Z,oy,C
+y039,ornek-2,,izleyici_07,b,0,2026-01-12T22:23:00Z,oy,B
+y040,ornek-3,,izleyici_01,A kapısı,2,2026-01-19T17:17:00Z,oy,A
+y041,ornek-3,,izleyici_02,B,1,2026-01-19T17:34:00Z,oy,B
+y042,ornek-3,,izleyici_03,a!!,0,2026-01-19T17:51:00Z,oy,A
+y043,ornek-3,,izleyici_05,tabii ki B,4,2026-01-19T18:08:00Z,oy,B
+y044,ornek-3,,izleyici_11,"A'yı seçsin, B tuzak",7,2026-01-19T18:25:00Z,oy,A
+y045,ornek-3,,izleyici_18,C,0,2026-01-19T18:42:00Z,diger,
+y046,ornek-3,,izleyici_31,cok guzel gidiyor boyle devam,8,2026-01-19T18:59:00Z,ovgu,
+y047,ornek-3,,izleyici_32,Kaç bölüm sürecek bu hikâye,6,2026-01-19T19:16:00Z,soru,
+y048,ornek-3,,izleyici_33,Bu bölüm biraz sıkıcıydı,3,2026-01-19T19:33:00Z,elestiri,
+y049,ornek-3,,izleyici_34,Senaryo mantıksız ilerliyor,2,2026-01-19T19:50:00Z,elestiri,
+y050,ornek-3,,izleyici_35,https://ornek.invalid ucuz takipçi,0,2026-01-19T20:07:00Z,spam,
+y051,ornek-3,,izleyici_36,Peki kediye ne oldu,17,2026-01-19T20:24:00Z,soru,
+y052,ornek-3,,izleyici_19,B diyorum,1,2026-01-19T20:41:00Z,oy,B
+y053,ornek-3,,izleyici_20,A bence,1,2026-01-19T20:58:00Z,oy,A
+y054,ornek-3,,izleyici_37,günaydın herkese,0,2026-01-19T21:15:00Z,diger,
+y055,ornek-3,,izleyici_38,Bravo,3,2026-01-19T21:32:00Z,ovgu,
+y056,ornek-3,,izleyici_39,Kapının arkasında annesi var bence,9,2026-01-19T21:49:00Z,diger,
