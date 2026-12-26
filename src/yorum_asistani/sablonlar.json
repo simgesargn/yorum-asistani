@@ -1,0 +1,26 @@
+{
+  "sss": [
+    {
+      "anahtarlar": ["yeni bolum", "devami ne zaman", "sonraki bolum", "bolum ne zaman"],
+      "cevap": "Yeni bölüm [gün ve saat yaz] yayında olacak. Oyunu yazmayı unutma, hikâye oylara göre ilerliyor."
+    },
+    {
+      "anahtarlar": ["hangi program", "neyle yap", "nasil yapiyor", "nasil ciz"],
+      "cevap": "Çizim ve kurguda [kullandığın araçları yaz] kullanıyorum. Merak ettiğin adım varsa yaz, anlatayım."
+    },
+    {
+      "anahtarlar": ["kac bolum", "toplam bolum"],
+      "cevap": "Bölüm sayısı oylara göre şekilleniyor. Şu anki planım [bölüm sayısı yaz] bölüm."
+    }
+  ],
+  "soru": ["[Bu soruya cevabını yaz]"],
+  "ovgu": [
+    "Çok teşekkür ederim, buna sevindim. Sence sıradaki bölümde ne olmalı?",
+    "Ne güzel yazmışsın, teşekkürler. En sevdiğin sahne hangisiydi?",
+    "Teşekkür ederim, böyle yorumlar yeni bölüm için enerji veriyor."
+  ],
+  "elestiri": [
+    "Açıkça yazdığın için teşekkürler, not aldım. Sence en çok neyi değiştirmeliyim?",
+    "Haklı olabilirsin, sıradaki bölümde buna dikkat edeceğim. Geri bildirimin için sağ ol."
+  ]
+}
